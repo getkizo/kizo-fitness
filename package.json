@@ -1,0 +1,7 @@
+{
+  "name": "@getkizo/kizo-fitness",
+  "version": "0.0.1",
+  "description": "Kizo sector for gyms, studios, and personal training",
+  "private": true,
+  "workspaces": ["apps/*", "modules/*", "packages/*", "adapters/*"]
+}
